@@ -69,8 +69,12 @@ var hayden = new Developer
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HaydenIsTheMeyer&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight&title_color=F26B1D&icon_color=F26B1D" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaydenIsTheMeyer&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&title_color=F26B1D" alt="Top languages" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most-committed languages" />
 </p>
 
 <p align="center">
